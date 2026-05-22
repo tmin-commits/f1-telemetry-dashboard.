@@ -1,0 +1,61 @@
+ 
+  { name: "SAI", pace: 96.44, compoun
+  { name: "NOR", pace: 96.58, compound: "HARD" },
+
+  { name: "PIA", pace: 96.91, compound: "HARD" },
+
+  { name: "ALO", pace: 96.91, compound: "HARD" },
+
+  { name: "LEC", pace: 96.92, compound: "HARD" },
+
+  { name: "RUS", pace: 96.94, compound: "HARD" },
+
+  { name: "HAM", pace: 97.01, compound: "HARD" },
+
+  { name: "STR", pace: 97.72, compound: "SOFT" },
+
+  { name: "TSU", pace: 97.92, compound: "HARD" },
+
+  { name: "HUL", pace: 97.92, compound: "HARD" },
+
+  { name: "SAR", pace: 98.73, compound: "HARD" },
+
+  { name: "BOT", pace: 99.27, compound: "HARD" },
+
+  { name: "MAG", pace: 99.31, compound: "HARD" },
+
+  { name: "OCO", pace: 99.65, compound: "HARD" },
+
+  { name: "GAS", pace: 99.82, compound: "HARD" },
+
+  { name: "ZHO", pace: 103.96, compound: "SOFT" },
+
+];
+
+const colors = { SOFT: "#E8002D", MEDIUM: "#FFF200", HARD: "#EBEBEB" };
+
+function DriverCard({ name, pace, compound }) {
+
+  return (
+
+    <div style={{ background: "#1A1A1A", margin: "8px", padding: "12px", borderRadius: "8px", borderLeft: `4px solid ${colors[compound]}` }}>
+
+      <span style={{ color: "#FFFFFF", fontFamily: "Arial", fontWeight: "bold", fontSize: "18px" }}>{name}</span>
+
+      <span style={{ color: "#AAAAAA", fontFamily: "Arial", marginLeft: "20px" }}>{pace.toFixed(3)}s avg</span>
+
+      <span style={{ color: colors[compound], fontFamily: "Arial", marginLeft: "20px", fontSize: "12px" }}>{compound}</span>
+
+    </div>
+
+  );
+
+}
+
+function App() {
+
+  return (
+
+    <div style={{ backgroundColor: "#0A0A0A", minHeight: "100vh", padding: "20px" }}>
+
+      <
